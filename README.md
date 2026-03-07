@@ -1,6 +1,6 @@
-# Presence One Enclosure
+# Sentinel Enclosure
 
-This is the enclosure for Presence One, an open-source mmWave presence sensor using Matter over Thread.
+This is the enclosure for Sentinel, an open-source mmWave presence sensor using Matter over Thread.
 
 ## Prerequisites
 
@@ -9,4 +9,5 @@ This is the enclosure for Presence One, an open-source mmWave presence sensor us
 ## Licensing
 
 This project is licensed under **CERN-OHL-S v2.0** (see LICENSE in root).
+
 
